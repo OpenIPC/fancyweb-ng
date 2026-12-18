@@ -9,7 +9,7 @@ export const mStarSOCs: SoCItem[] = [
     model: 'MSC313E',
     address: '0x21000000',
     stage: 'WIP',
-    bootloader: 'u-boot-msc313e-universal.bin',
+    bootloader: 'u-boot-msc313e-nor.bin',
     firmware: 'openipc.msc313e-nor-lite.tgz',
     featured: false,
     core: null,
